@@ -3,7 +3,7 @@ package CTQJ;
 public  class AnimalCreater {
    static Animal createAnimal(String type) {
         switch (type.toLowerCase()) {
-            case "cow"
+            case "cow":
                 return new Cow();
             case "dog":
                 return new Dog();
