@@ -6,7 +6,7 @@ public class MorgageCalculator {
         final byte monthinayear=12;
         final byte percentage = 100;
         Scanner scan= new Scanner(System.in);
-        System.out.print("What is the principal");
+        System.out.print("Wh is the principal");
         Double principal= scan.nextDouble();
         System.out.print("Enter your annual interest rate: "); 
         Double annualInterestRate= scan.nextDouble();
