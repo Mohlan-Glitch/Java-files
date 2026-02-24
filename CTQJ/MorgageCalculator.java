@@ -9,6 +9,7 @@ public class MorgageCalculator {
         System.out.print("What is the principal");
         Double principal= scan.nextDouble();
         System.out.print("Enter your annual interest rate: "); 
+        System.out.print("What is wrong");
         Double annualInterestRate= scan.nextDouble();
         Double monthlyInterestRate= annualInterestRate/percentage/monthinayear;
     //  float monthlyInterestRate=rateInDecimal/12;
