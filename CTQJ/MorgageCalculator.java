@@ -10,11 +10,14 @@ public class MorgageCalculator {
         int loanPeriod =0;
         Scanner scan= new Scanner(System.in);
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
         System.out.print("Wh is the principal");
         Double principal= scan.nextDouble();
         System.out.print("Enter your annual interest rate: "); 
         Double annualInterestRate= scan.nextDouble();
 =======
+=======
+>>>>>>> Stashed changes
      while(true){  
          System.out.print("Principal(Enter a value between $1000 to $1000000:");
         principal= scan.nextDouble();
@@ -31,6 +34,9 @@ public class MorgageCalculator {
         else{ 
             break;}
         }
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
 >>>>>>> Stashed changes
         Double monthlyInterestRate= annualInterestRate/percentage/monthinayear;
         while (true) {
