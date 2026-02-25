@@ -37,7 +37,7 @@ public class MorgageCalculator {
         }
         double x=(Math.pow(1+monthlyInterestRate, loanPeriod));
         double mortgagepayment = (principal)*(monthlyInterestRate*x)/(x-1);
-        scan.close();
+        scann.close();
         System.out.println("Your monthly mortgage payment is: $" + mortgagepayment);      
     }
 }
