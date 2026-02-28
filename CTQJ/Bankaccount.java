@@ -15,7 +15,7 @@ public class Bankaccount {
         return withdraw;
     }
     static void getBalance(){
-        System.out.print("The balance is:" + accountBalance);
+        System.out.print("The balance is:" + bankrupt);
     }
        public static void main(String [] args){
         Scanner scan= new Scanner(System.in);
