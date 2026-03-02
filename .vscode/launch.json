@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Bankaccount",
+            "request": "launch",
+            "mainClass": "CTQJ.Bankaccount",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
+            "name": "UsernameContainDigitTester",
+            "request": "launch",
+            "mainClass": "CTQJ.UsernameContainDigitTester",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
             "name": "Current File",
             "request": "launch",
             "mainClass": "${file}"

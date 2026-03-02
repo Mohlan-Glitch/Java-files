@@ -1,4 +1,4 @@
-package CTQJ;
+package ANIM;
 
 abstract class Land extends Animal {
   @Override

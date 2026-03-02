@@ -1,4 +1,4 @@
-package CTQJ;
+package Javafiles;
 public class Conditionals{
 public static void main(String [] args){
 int x=20;

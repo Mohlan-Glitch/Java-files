@@ -1,4 +1,4 @@
-package CTQJ;
+package ANIM;
 
 public  class AnimalCreater {
    static Animal createAnimal(String type) {

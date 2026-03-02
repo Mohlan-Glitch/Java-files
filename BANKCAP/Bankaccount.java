@@ -1,4 +1,4 @@
-package CTQJ;
+package BANKCAP;
 import java.util.Scanner;
 public class Bankaccount {
    static Long accountNumber;
@@ -28,10 +28,8 @@ public class Bankaccount {
                     accountName=scan.nextLine();
                     accountNumber= (Math.round(Math.random()*11_000_000_000l));
                      while(true){
-                            System.out.print("What is your name:");
-                            accountName=scan.nextLine();
-                        if(accountName.isBlank()){
-                            System.out.println("Enter Name again");
+                        if(accountName.isBlank() || accountName.matches("\\d")){
+                            System.out.print("Enter Name again:");
                             accountName=scan.nextLine();      
                             }  
                             else{

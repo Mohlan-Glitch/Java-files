@@ -1,4 +1,4 @@
-package CTQJ;
+package ANIM;
 
 public class Bat extends Fly{
     @Override

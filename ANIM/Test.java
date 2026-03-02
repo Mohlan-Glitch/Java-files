@@ -1,4 +1,4 @@
-package CTQJ;
+package ANIM;
 public class Test{
 public static void main(String[] args) {
     String [] animals = {"cow", "owl", "parrot", "titus", "shark", "whale", "bat", "dog"};

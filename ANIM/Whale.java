@@ -1,4 +1,4 @@
-package CTQJ;
+package ANIM;
 
 public class Whale extends Aquatic {
     @Override

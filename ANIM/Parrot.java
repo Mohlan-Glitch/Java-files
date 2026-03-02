@@ -1,4 +1,4 @@
-package CTQJ;
+package ANIM;
 
 public class Parrot extends Fly {
     @Override

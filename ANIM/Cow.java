@@ -1,4 +1,4 @@
-package CTQJ;
+package ANIM;
 
 public class Cow extends Land {
     @Override
