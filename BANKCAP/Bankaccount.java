@@ -28,7 +28,7 @@ public class Bankaccount {
                     accountName=scan.nextLine();
                     accountNumber= (Math.round(Math.random()*11_000_000_000l));
                      while(true){
-                        if(accountName.isBlank() || accountName.matches("\\d")){
+                        if(accountName.isBlank() || accountName.matches(".*\\d.*")){
                             System.out.print("Enter Name again:");
                             accountName=scan.nextLine();      
                             }  
@@ -36,7 +36,12 @@ public class Bankaccount {
                                 break;
                             }                   
                         }
-                    }
+                   break; }
+                    case 2:
+                        {
+                            System.out.println("which account are you deositing too(Enter account number):");
+
+                        }
                 }
         long deposit=0;
          System.out.print("How much are you depositing:");

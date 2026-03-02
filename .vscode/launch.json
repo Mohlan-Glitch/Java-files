@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Test",
+            "request": "launch",
+            "mainClass": "Testingfilesnotprojrct.Test",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
             "name": "Bankaccount",
             "request": "launch",
             "mainClass": "BANKCAP.Bankaccount",
