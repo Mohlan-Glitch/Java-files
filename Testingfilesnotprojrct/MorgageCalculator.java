@@ -1,5 +1,5 @@
 
-package Javafiles;
+package Testingfilesnotprojrct;
 import java.util.Scanner;
 public class MorgageCalculator {
     public static void main(String[] args) {
