@@ -8,6 +8,13 @@
             "type": "java",
             "name": "Bankaccount",
             "request": "launch",
+            "mainClass": "BANKCAP.Bankaccount",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
+            "name": "Bankaccount",
+            "request": "launch",
             "mainClass": "CTQJ.Bankaccount",
             "projectName": "Java files_4331fd31"
         },
