@@ -21,19 +21,25 @@ public class Bankaccount {
         Scanner scan= new Scanner(System.in);
         System.out.print("MENU \n Enter 1 to create account: \n Enter 2 to deposit:\n Enter 3 to withdraw:\n Enter 4 to Show all accounts:\n Exit\n");
         int menuChoice= scan.nextInt();
+        scan.nextLine();
         switch(menuChoice){
-            case 1:
-                { 
-                    System.out.println("What is your name:");
+            case 1:   
+            {       System.out.print("What is your name:");
                     accountName=scan.nextLine();
-                    accountNumber= (Math.round(Math.random()*9));
-                    for(int i=0; i<11; i++){
-                        String a= ;
+                    accountNumber= (Math.round(Math.random()*11_000_000_000l));
+                     while(true){
+                            System.out.print("What is your name:");
+                            accountName=scan.nextLine();
+                        if(accountName.isBlank()){
+                            System.out.println("Enter Name again");
+                            accountName=scan.nextLine();      
+                            }  
+                            else{
+                                break;
+                            }                   
+                        }
                     }
-
-
                 }
-        }
         long deposit=0;
          System.out.print("How much are you depositing:");
          deposit = scan.nextLong();
