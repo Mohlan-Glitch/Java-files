@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "BankaccountUI",
+            "request": "launch",
+            "mainClass": "BANKCAP.BankaccountUI",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
+            "name": "Back",
+            "request": "launch",
+            "mainClass": "Testingfilesnotprojrct.Back",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
             "name": "Addder",
             "request": "launch",
             "mainClass": "Testingfilesnotprojrct.Addder",
