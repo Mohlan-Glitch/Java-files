@@ -17,7 +17,7 @@ public class BankaccBckend {
     static void getBalance(){
         System.out.print("The balance is:" + accountBalance);
     }
-       public static void bankMethod(){
+        void bankMethod(){
         Scanner scan= new Scanner(System.in);
         System.out.print("MENU \n Enter 1 to create account: \n Enter 2 to deposit:\n Enter 3 to withdraw:\n Enter 4 to Show all accounts:\n Exit\n");
         int menuChoice= scan.nextInt();

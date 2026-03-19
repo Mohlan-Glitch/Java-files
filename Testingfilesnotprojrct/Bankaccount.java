@@ -18,14 +18,14 @@ public class Bankaccount {
         System.out.print("The balance is:" + accountBalance);
     }
        public static void main(String [] args){
-        Bankaccount acc= new Bankaccount();
+       Bankaccount acc= new Bankaccount();
         Scanner scan= new Scanner(System.in);
         System.out.print("MENU \n Enter 1 to create account: \n Enter 2 to deposit:\n Enter 3 to withdraw:\n Enter 4 to Show all accounts:\n Exit\n");
         int menuChoice= scan.nextInt();
         scan.nextLine();
         switch(menuChoice){
             case 1:   
-            {     Bankaccount acc= new Bankaccount();
+            {    // Bankaccount acc= new Bankaccount();
                   System.out.print("What is your name:");           
                     String name = acc.accountName=scan.nextLine();
                     acc.accountNumber= (Math.round(Math.random()*11_000_000_000l));
