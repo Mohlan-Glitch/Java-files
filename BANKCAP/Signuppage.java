@@ -14,6 +14,7 @@ package BANKCAP;
               NIN=scan.nextLong();
               System.out.println("Enter your current age");
               age=scan.nextInt();
+              accountNumber= (Math.round(Math.random()*11_000_000_000l));
                      while(true){
                         if(accountName.isBlank() || accountName.matches(".*\\d.*")){
                             System.out.print("Enter Name again:");
@@ -22,5 +23,5 @@ package BANKCAP;
                                 break;
                             }
 }
-}
+scan.close();}
         }
