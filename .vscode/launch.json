@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Liccemall",
+            "request": "launch",
+            "mainClass": "Testingfilesnotprojrct.Liccemall",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
             "name": "BankaccountUI",
             "request": "launch",
             "mainClass": "BANKCAP.BankaccountUI",

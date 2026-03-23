@@ -1,4 +1,5 @@
-package BANKCAP;
+package Testingfilesnotprojrct;
+/*package BANKCAP;
 import java.util.Scanner;
 public class BankaccBckend {
    static Long accountNumber;
@@ -58,3 +59,4 @@ public class BankaccBckend {
         scan.close();
        }
 }
+*/
