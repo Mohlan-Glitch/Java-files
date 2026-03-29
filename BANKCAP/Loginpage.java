@@ -9,6 +9,9 @@ import java.util.Scanner;
     void accountCreator(){
         Scanner scan= new Scanner(System.in);
         System.out.print("Hey User Enter your account number");
-        sc
+        long accountNumber=scan.nextLong();
+        System.out.print("Hey User Enter your password");
+        long password=scan.nextLong();
+        scan.close();
     }
 }
