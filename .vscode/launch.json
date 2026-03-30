@@ -8,6 +8,13 @@
             "type": "java",
             "name": "Letmelearnsomearraysgodddamnit",
             "request": "launch",
+            "mainClass": "ANIM.Letmelearnsomearraysgodddamnit",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
+            "name": "Letmelearnsomearraysgodddamnit",
+            "request": "launch",
             "mainClass": "Testingfilesnotprojrct.Letmelearnsomearraysgodddamnit",
             "projectName": "Java files_4331fd31"
         },
