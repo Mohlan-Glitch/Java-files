@@ -6,6 +6,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Letmelearnsomearraysgodddamnit",
+            "request": "launch",
+            "mainClass": "Testingfilesnotprojrct.Letmelearnsomearraysgodddamnit",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
+            "name": "Myvideo",
+            "request": "launch",
+            "mainClass": "Testingfilesnotprojrct.Myvideo",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
             "name": "Home",
             "request": "launch",
             "mainClass": "BANKCAP.Home",
