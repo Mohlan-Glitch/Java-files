@@ -4,5 +4,6 @@ abstract class Bank {
     long NIN;
     String accountName;
    long accountBalance;  
+   static Long accountNumber;
    abstract void accountCreator();
 }
