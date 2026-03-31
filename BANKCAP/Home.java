@@ -11,5 +11,6 @@ public class Home {
         System.out.println("You have inputted a number");
        }*/
        Factorymethod.createAccount(a).accountCreator(); 
+       scan.close();
     }
 }

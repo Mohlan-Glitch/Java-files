@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Teestf",
+            "request": "launch",
+            "mainClass": "Testingfilesnotprojrct.Teestf",
+            "projectName": "Java files_4331fd31"
+        },
+        {
+            "type": "java",
             "name": "Letmelearnsomearraysgodddamnit",
             "request": "launch",
             "mainClass": "ANIM.Letmelearnsomearraysgodddamnit",
