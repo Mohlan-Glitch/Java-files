@@ -1,12 +1,15 @@
 package BANKCAP;
-    import java.util.Scanner;
-        public class Signuppage extends Bank {
-            static Long accountNumber;
-            static int age;
-            static long NIN;
-            static String accountName;
-            static long accountBalance; 
-            void accountCreator(){
+
+import java.util.Scanner;
+
+public class Signuppage extends Bank {
+    static Long accountNumber;
+    static int age;
+    static long NIN;
+    static String accountName;
+    static long accountBalance;
+
+    void accountCreator(){
                 Scanner scan= new Scanner(System.in);
               System.out.print("What is your name:");
                     accountName=scan.nextLine();
@@ -23,5 +26,8 @@ package BANKCAP;
                                 break;
                             }
 }
-scan.close();}
-        }
+scan.close();
+
+System.out.println("Hello "+ accountName+ " here is your account number:"accountNumber);
+}
+}
