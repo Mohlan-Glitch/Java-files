@@ -7,8 +7,15 @@ public class Home {
     System.out.print(
         "Hey user, HI enter your choice if you would like to create an account or login i.e, Enter Login to login and Signup to craete account:");
     Scanner scan = new Scanner(System.in);
-    String a = scan.nextLine();
-    Factorymethod.createAccount(a).accountCreator();
+    Bank account = null;
+    while (account == null) {
+      System.out.print("Enter login or signup: ");
+      String value = scan.nextLine();
+      account = Factorymethod.createAccount(value);
+
+    }
+    System.out.println("Valid input received!");
+    Factorymethod.createAccount(account);
     scan.close();
   }
 }
