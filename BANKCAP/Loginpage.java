@@ -3,10 +3,6 @@ package BANKCAP;
 import java.util.Scanner;
 
 class Loginpage extends Bank {
-    int age;
-    long NIN;
-    String accountName;
-    long accountBalance;
 
     @Override
     void accountCreator() {
