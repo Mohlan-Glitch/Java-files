@@ -4,11 +4,6 @@ import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Signuppage extends Bank {
-    static Long accountNumber;
-    static int age;
-    static long NIN;
-    static String accountName;
-    static long accountBalance;
 
     void accountCreator() {
         Scanner scan = new Scanner(System.in);

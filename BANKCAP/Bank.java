@@ -9,7 +9,7 @@ class Bank {
    String password;
 
    void accountCreator() {
-   };
+   }
 
    Bank() {
       this.accountName = "Default";
