@@ -8,7 +8,7 @@ public class Factorymethod {
             case "signup":
                 return new Signuppage();
             default:
-                System.out.println("Error Enter login or signup: " + value);
+                System.out.println("Error, Enter login or signup: " + value);
                 return null;
         }
     }
