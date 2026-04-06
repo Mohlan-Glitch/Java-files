@@ -26,5 +26,6 @@ public class Signuppage extends Bank {
         System.out.println("Hello " + accountName + " here is your account number:" + accountNumber);
         ArrayList<Bank> dataBase = new ArrayList<>();
         dataBase.add(new Bank(accountName, age, accountNumber, NIN, accountBalance, password));
+        System.out.println(dataBase);
     }
 }

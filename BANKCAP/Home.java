@@ -19,5 +19,6 @@ public class Home {
     System.out.println("Valid input received!");
     Factorymethod.createAccount(Factstring).accountCreator();
     scan.close();
+
   }
 }
