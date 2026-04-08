@@ -4,7 +4,7 @@ class Bank {
    int age;
    long NIN;
    String accountName;
-   long accountBalance;
+   double accountBalance;
    Long accountNumber;
    String password;
 
@@ -20,12 +20,18 @@ class Bank {
       this.password = "passsword";
    }
 
-   Bank(String name, int age, Long accountnumber, Long NIN, Long accountBalance, String password) {
+   Bank(String name, int age, Long accountnumber, Long NIN, double accountBalance, String password) {
       this.accountName = name;
       this.age = age;
       this.accountNumber = accountnumber;
       this.NIN = NIN;
       this.accountBalance = accountBalance;
       this.password = password;
+   }
+
+   void getData() {
+      System.out.print("Hello, User here are your data \n Account name: " + accountName + "\n User Age:" + age
+            + "\n User Account Number:" + accountNumber + "NIN:" + NIN + "Account Balance:" + accountBalance
+            + "\nPassword:" + password);
    }
 }
