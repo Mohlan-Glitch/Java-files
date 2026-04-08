@@ -13,9 +13,9 @@ public class Signuppage extends Bank {
         NIN = scan.nextLong();
         System.out.print("Enter your current age:");
         age = scan.nextInt();
-        accountNumber = (Math.round(Math.random() * 11_000_000_000l));
         System.out.print("Hi " + accountName + " please enter your preferred password:");
         password = scan.nextLine();
+        accountNumber = (Math.round(Math.random() * 11_000_000_000l));
         while (true) {
             if (accountName.isBlank() || accountName.matches(".*\\d.*")) {
                 System.out.print("Enter Name again:");
