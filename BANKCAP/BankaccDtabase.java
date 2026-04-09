@@ -23,4 +23,8 @@ public class BankaccDtabase extends Bank {
         dataBase.add(a8);
 
     }
+
+    void getDta(String a) {
+
+    }
 }
