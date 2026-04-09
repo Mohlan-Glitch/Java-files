@@ -41,4 +41,53 @@ class Bank {
       System.out.println("Account Balance: ₦" + accountBalance);
       System.out.println("------------------------\n");
    }
+
+   void printName() {
+      System.out.println(accountName);
+   }
+
+   void printAge() {
+      System.out.println(age);
+   }
+
+   void printAccountNumber() {
+      System.out.println(accountNumber);
+   }
+
+   void printNIN() {
+      System.out.println(NIN);
+   }
+
+   void printAccountBalance() {
+      System.out.println(accountBalance);
+   }
+
+   void printPassword() {
+      System.out.println(password);
+
+   }
+
+   String getName() {
+      return accountName;
+   }
+
+   int getAge() {
+      return age;
+   }
+
+   long getAccountNumber() {
+      return accountNumber;
+   }
+
+   long getNIN() {
+      return NIN;
+   }
+
+   double getAccountBalance() {
+      return accountBalance;
+   }
+
+   String getPassword() {
+      return password;
+   }
 }

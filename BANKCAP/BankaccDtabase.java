@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class BankaccDtabase extends Bank {
     void loadDatabase() {
         ArrayList<Bank> dataBase = new ArrayList<>();
-        Bank a1 = new Bank(accountName, age, accountNumber, NIN, accountBalance, password);
+        Bank a1 = new Bank("Samuel Okafor", 23, 90123456789L, 11223344556L, 18450.75, "samuel@2026");
         Bank a2 = new Bank("Azalee", 20, 12345678901l, 98765432101l, 15000.50, "pass123");
         Bank a3 = new Bank("Deborah", 19, 23456789012L, 87654321012l, 22000.75, "debby456");
         Bank a4 = new Bank("Michael", 25, 34567890123L, 76543210987l, 5000.00, "mike789");
@@ -21,10 +21,6 @@ public class BankaccDtabase extends Bank {
         dataBase.add(a6);
         dataBase.add(a7);
         dataBase.add(a8);
-
-    }
-
-    void getDta(String a) {
-
+        a2.getData();
     }
 }
