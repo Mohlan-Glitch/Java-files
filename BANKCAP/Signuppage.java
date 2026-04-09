@@ -14,14 +14,14 @@ public class Signuppage extends Bank {
         System.out.print("Enter your current age:");
         age = scan.nextInt();
         System.out.print("Hi " + accountName + " please enter your preferred password:");
+        scan.nextLine();
         password = scan.nextLine();
         accountNumber = (Math.round(Math.random() * 11_000_000_000l));
         while (true) {
-            if (accountName.isBlank() || accountName.matches(".*\\d.*")) {
-                System.out.print("Enter Name again:");
+            if (accountName.isBlank()
+                    || accountName.matches(".*\\d.*") && (password.isBlank() || (password.isEmpty()))) {
+                System.out.print("Enter Name again or password again:");
                 accountName = scan.nextLine();
-                if (password.isBlank() || password.isEmpty())
-                    System.out.println("invalid password, Try enterring atleast a value");
             } else {
                 break;
             }
@@ -31,7 +31,8 @@ public class Signuppage extends Bank {
         // System.out.println("Hello " + accountName + " here is your account number:" +
         // accountNumber);
         ArrayList<Bank> dataBase = new ArrayList<>();
-        dataBase.add(new Bank(accountName, age, accountNumber, NIN, accountBalance, password));
-        System.out.println(dataBase);
+        Bank a1 = new Bank(accountName, age, accountNumber, NIN, accountBalance, password);
+        dataBase.add(a1);
+        getData();
     }
 }
