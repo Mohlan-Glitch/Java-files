@@ -1,11 +1,10 @@
 package BANKCAP;
 
-import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Signuppage extends Bank {
 
-    void accountCreator() {
+    void account() {
         Scanner scan = new Scanner(System.in);
         System.out.print("What is your name:");
         accountName = scan.nextLine();
@@ -19,9 +18,18 @@ public class Signuppage extends Bank {
         accountNumber = (Math.round(Math.random() * 11_000_000_000l));
         while (true) {
             if (accountName.isBlank()
-                    || accountName.matches(".*\\d.*") && (password.isBlank() || (password.isEmpty()))) {
+                    || accountName.matches(".*\\d.*")) {
                 System.out.print("Enter Name again or password again:");
                 accountName = scan.nextLine();
+            } else {
+                break;
+            }
+        }
+        while (true) {
+            if (password.isBlank()
+                    || password.isEmpty()) {
+                System.out.print("zero input, enter password again:");
+                password = scan.nextLine();
             } else {
                 break;
             }
@@ -30,9 +38,5 @@ public class Signuppage extends Bank {
         accountBalance = 0.0;
         // System.out.println("Hello " + accountName + " here is your account number:" +
         // accountNumber);
-        ArrayList<Bank> dataBase = new ArrayList<>();
-        Bank a1 = new Bank(accountName, age, accountNumber, NIN, accountBalance, password);
-        dataBase.add(a1);
-        getData();
     }
 }

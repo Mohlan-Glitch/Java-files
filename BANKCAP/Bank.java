@@ -8,7 +8,7 @@ class Bank {
    Long accountNumber;
    String password;
 
-   void accountCreator() {
+   void account() {
    }
 
    Bank() {
@@ -29,9 +29,16 @@ class Bank {
       this.password = password;
    }
 
+   /*
+    */
+
    void getData() {
-      System.out.print("Hello, User here are your data \n Account name: " + accountName + "\n User Age:" + age
-            + "\n User Account Number:" + accountNumber + "NIN:" + NIN + "Account Balance:" + accountBalance
-            + "\nPassword:" + password);
+      System.out.println("\n--- Account Details ---");
+      System.out.println("Name: " + accountName);
+      System.out.println("Age: " + age);
+      System.out.println("Account Number: " + accountNumber);
+      System.out.println("NIN: " + NIN);
+      System.out.println("Account Balance: ₦" + accountBalance);
+      System.out.println("------------------------\n");
    }
 }
