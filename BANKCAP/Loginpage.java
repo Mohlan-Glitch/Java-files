@@ -15,10 +15,35 @@ class Loginpage extends Bank {
         b2.loadDatabase();
         // System.out.println(b2.dataBase.size());
         Bank user = b2.dataBase.get(0);
+        String value;
+        long deposit;
+        long withdraw;
         for (int i = 0; i < 9; i++) {
             user = b2.dataBase.get(i);
             if (user.getAccountNumber() == accountNumber && password.equals(user.getPassword())) {
                 System.out.println("Account found \n Welcome ");
+                user.getName();
+                System.out.println("==================================");
+                System.out.println("        BANK MENU SYSTEM          ");
+                System.out.println("==================================");
+                System.out.println("What would you like to do today?");
+                System.out.println();
+                System.out.println("1. Deposit Money        (type: deposit)");
+                System.out.println("2. Withdraw Money       (type: withdraw)");
+                System.out.println("3. Check Balance        (type: check)");
+                System.out.println("==================================");
+                System.out.print("Enter your choice: ");
+                value = scan.nextLine();
+                if (value.equalsIgnoreCase("deposit")) {
+                    System.out.print("How much are you depositing:");
+                    deposit = scan.nextLong();
+                    depositMoney(deposit);
+                }
+                if (value.equalsIgnoreCase("withdraw")) {
+                    System.out.print("How much are you withdrawing:");
+                    withdraw = scan.nextLong();
+                    withdrawMoney(withdraw);
+                }
                 user.getData();
                 break;
             } else {

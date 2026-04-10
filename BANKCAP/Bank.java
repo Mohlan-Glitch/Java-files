@@ -4,7 +4,7 @@ class Bank {
    int age;
    long NIN;
    String accountName;
-   double accountBalance;
+   long accountBalance;
    Long accountNumber;
    String password;
 
@@ -20,7 +20,7 @@ class Bank {
       this.password = "passsword";
    }
 
-   Bank(String name, int age, Long accountnumber, Long NIN, double accountBalance, String password) {
+   Bank(String name, int age, Long accountnumber, Long NIN, long accountBalance, String password) {
       this.accountName = name;
       this.age = age;
       this.accountNumber = accountnumber;

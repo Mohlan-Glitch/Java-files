@@ -35,7 +35,7 @@ public class Signuppage extends Bank {
             }
         }
         scan.close();
-        accountBalance = 0.0;
+        accountBalance = 0;
         // System.out.println("Hello " + accountName + " here is your account number:" +
         // accountNumber);
     }
