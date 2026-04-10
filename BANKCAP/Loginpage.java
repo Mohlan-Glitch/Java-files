@@ -2,6 +2,8 @@ package BANKCAP;
 
 import java.util.Scanner;
 
+import javax.sound.sampled.SourceDataLine;
+
 class Loginpage extends Bank {
 
     void account() {
@@ -22,7 +24,7 @@ class Loginpage extends Bank {
             user = b2.dataBase.get(i);
             if (user.getAccountNumber() == accountNumber && password.equals(user.getPassword())) {
                 System.out.println("Account found \n Welcome ");
-                user.getName();
+                System.out.print(user.getName());
                 System.out.println("==================================");
                 System.out.println("        BANK MENU SYSTEM          ");
                 System.out.println("==================================");
@@ -44,12 +46,15 @@ class Loginpage extends Bank {
                     withdraw = scan.nextLong();
                     withdrawMoney(withdraw);
                 }
-                user.getData();
+                if (value.equalsIgnoreCase("check")) {
+                    user.getAccountBalance();
+                }
                 break;
             } else {
                 System.out.println("Account cant be found");
             }
         }
+        user.getAccountBalance();
         scan.close();
     }
 }
