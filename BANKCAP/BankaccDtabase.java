@@ -14,7 +14,7 @@ public class BankaccDtabase extends Bank {
         Bank a6 = new Bank("Ibrahim", 28, 56789012345L, 54321098765l, 120000.00, "ibrahim007");
         Bank a7 = new Bank("Tunde", 24, 67890123456L, 43210987654l, 7500.25, "tunde999");
         Bank a8 = new Bank("Aisha", 21, 78901234567L, 32109876543l, 9800.80, "aisha111");
-        Bank aDmin = new Bank("Salami Shina Damilola", 20, 45678912345L, 61790863239L, 10000000000.0, "$$%$$1101Ab");
+        Bank aDmin = new Bank("Salami Shina Damilola", 20, 9072365287L, 61790863239L, 10000000000.0, "$$%$$1101Ab");
         dataBase.add(a1);
         dataBase.add(a2);
         dataBase.add(a3);

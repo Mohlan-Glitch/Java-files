@@ -87,4 +87,14 @@ class Bank {
    String getPassword() {
       return password;
    }
+
+   long depositMoney(long deposit) {
+      accountBalance += deposit;
+      return deposit;
+   }
+
+   long withdrawMoney(long withdraw) {
+      accountBalance -= withdraw;
+      return withdraw;
+   }
 }

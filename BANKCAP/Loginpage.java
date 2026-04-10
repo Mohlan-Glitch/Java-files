@@ -15,7 +15,7 @@ class Loginpage extends Bank {
         b2.loadDatabase();
         // System.out.println(b2.dataBase.size());
         Bank user = b2.dataBase.get(0);
-        for (int i = 0; i < 8; i++) {
+        for (int i = 0; i < 9; i++) {
             user = b2.dataBase.get(i);
             if (user.getAccountNumber() == accountNumber && password.equals(user.getPassword())) {
                 System.out.println("Account found \n Welcome ");
