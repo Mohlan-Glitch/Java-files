@@ -29,9 +29,6 @@ class Bank {
       this.password = password;
    }
 
-   /*
-    */
-
    void getData() {
       System.out.println("\n--- Account Details ---");
       System.out.println("Name: " + accountName);
