@@ -21,6 +21,6 @@ public class BankaccDtabase extends Bank {
         dataBase.add(a6);
         dataBase.add(a7);
         dataBase.add(a8);
-        a2.getData();
+
     }
 }
