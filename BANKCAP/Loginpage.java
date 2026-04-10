@@ -43,6 +43,7 @@ class Loginpage extends Bank {
                     System.out.print("How much are you withdrawing:");
                     withdraw = scan.nextLong();
                     withdrawMoney(withdraw);
+                    System.out.print(user.getAccountBalance());
                 }
                 if (value.equalsIgnoreCase("check")) {
                     user.getAccountBalance();
@@ -52,7 +53,7 @@ class Loginpage extends Bank {
                 System.out.println("Account cant be found");
             }
         }
-        user.getAccountBalance();
+        System.out.println(user.getAccountBalance());
         scan.close();
     }
 }
