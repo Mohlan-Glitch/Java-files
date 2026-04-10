@@ -90,11 +90,11 @@ class Bank {
 
    long depositMoney(long deposit) {
       accountBalance += deposit;
-      return deposit;
+      return accountBalance;
    }
 
    long withdrawMoney(long withdraw) {
       accountBalance -= withdraw;
-      return withdraw;
+      return accountBalance;
    }
 }
