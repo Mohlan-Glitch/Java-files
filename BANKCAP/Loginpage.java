@@ -31,29 +31,29 @@ class Loginpage extends Bank {
                 System.out.println("1. Deposit Money        (type: deposit)");
                 System.out.println("2. Withdraw Money       (type: withdraw)");
                 System.out.println("3. Check Balance        (type: check)");
+                System.out.println("4. Exit/Logout          (type: exit)");
                 System.out.println("==================================");
                 System.out.print("Enter your choice: ");
                 value = scan.nextLine();
                 if (value.equalsIgnoreCase("deposit")) {
                     System.out.print("How much are you depositing:");
                     deposit = scan.nextLong();
-                    depositMoney(deposit);
-                }
-                if (value.equalsIgnoreCase("withdraw")) {
+                    user.depositMoney(deposit);
+                } else if (value.equalsIgnoreCase("withdraw")) {
                     System.out.print("How much are you withdrawing:");
                     withdraw = scan.nextLong();
-                    withdrawMoney(withdraw);
+                    user.withdrawMoney(withdraw);
+                    System.out.print("Withdrawal successfull, your current balanace is :");
                     System.out.print(user.getAccountBalance());
-                }
-                if (value.equalsIgnoreCase("check")) {
+                } else if (value.equalsIgnoreCase("check")) {
                     user.getAccountBalance();
+                } else if (value.equalsIgnoreCase("Exit")) {
+                    break;
                 }
-                break;
             } else {
                 System.out.println("Account cant be found");
             }
         }
-        System.out.println(user.getAccountBalance());
         scan.close();
     }
 }

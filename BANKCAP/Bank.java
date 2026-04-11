@@ -80,7 +80,7 @@ class Bank {
       return NIN;
    }
 
-   double getAccountBalance() {
+   long getAccountBalance() {
       return accountBalance;
    }
 
