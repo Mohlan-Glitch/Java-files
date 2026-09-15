@@ -1,0 +1,10 @@
+# Java
+*.class
+*.jar
+bin/
+out/
+
+# Visual Basic
+obj/
+*.exe
+*.dll
